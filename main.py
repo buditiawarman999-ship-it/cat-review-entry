@@ -1,3 +1,4 @@
+"""The cat reviews its human: punctual feeder, chaotic life, one routine in the house — the cat's."""
 import os
 
 LINE = "You feed me at 6 a.m. sharp yet call your own life 'a work in progress' — I have seen your search history, and I am the only one in this house with a routine."
